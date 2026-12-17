@@ -1,0 +1,36 @@
+# Output notebook Google Colab (tidak disimpan di Git)
+roblox_clean.csv
+roblox_clustered.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.joblib
+.venv/
+venv/
+.env
+
+# Freebuff local metadata
+.freebuff/
+.cloud-attachments/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Artikel / berkas KTI
+Artikel_*.docx
+Artikel_*.pdf
+Evaluasi_UAS_Tata_Tulis.docx
+Evaluasi_UAS_Tata_Tulis.pdf
+Referensi_Artikel_SESSION.*
+artikel_gambar/
+scripts/build_article*.py
+scripts/build_article_figures.py
+scripts/build_workbook.py
+scripts/build_uas_evaluation.py
+scripts/verify_workbook.py
+scripts/to_pdf.ps1
+scripts/uas_to_pdf.ps1
+~$*.xlsx
